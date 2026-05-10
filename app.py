@@ -67,8 +67,6 @@ def route(pathname):
     pages = {
         "/":           (p1, actv, base, base, base),
         "/infrastructure": (p2, base, actv, base, base),
-        "/country":    (p3, base, base, actv, base),
-        "/mining":     (p4, base, base, base, actv),
     }
     layout, *nav_classes = pages.get(pathname, pages["/"])
     return layout, *nav_classes
