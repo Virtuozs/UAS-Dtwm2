@@ -1,0 +1,33 @@
+# environment variables
+.env
+
+# optional variants
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# virtual environments
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+logs/
+
+# pytest
+.pytest_cache/
+
+# ruff / mypy
+.ruff_cache/
+.mypy_cache/
+
+data/raw

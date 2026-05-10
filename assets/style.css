@@ -1,0 +1,338 @@
+/* ── DONGO Global Styles ───────────────────────────────────────── */
+
+body, html {
+    background-color: #222222 !important;
+    font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+/* ── Sidebar ────────────────────────────────────────────────────── */
+#sidebar {
+    position: fixed;
+    top: 0; left: 0;
+    width: 220px;
+    height: 100vh;
+    background: #141414;
+    border-right: 1px solid #333333;
+    padding-top: 24px;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-brand {
+    padding: 0 20px 24px;
+    border-bottom: 1px solid #333333;
+}
+
+.sidebar-brand .brand-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #FFC107;
+    letter-spacing: 0.05em;
+    margin: 0;
+}
+
+.sidebar-brand .brand-sub {
+    font-size: 10px;
+    color: #546E7A;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin: 4px 0 0;
+}
+
+.nav-section {
+    padding: 16px 0;
+    flex: 1;
+}
+
+.nav-link-item {
+    display: block;
+    padding: 10px 20px;
+    color: #78909C;
+    text-decoration: none;
+    font-size: 14px;
+    border-left: 3px solid transparent;
+    transition: all 0.15s ease;
+}
+
+.nav-link-item:hover {
+    color: #FFFFFF;
+    background: #222222;
+    text-decoration: none;
+}
+
+.nav-link-item.active {
+    color: #FFFFFF;
+    background: #2a2a2a;
+    border-left: 3px solid #FFC107;
+}
+
+.sidebar-footer {
+    padding: 16px 20px;
+    border-top: 1px solid #333333;
+    font-size: 11px;
+    color: #546E7A;
+    line-height: 1.6;
+}
+
+/* ── Main Content ───────────────────────────────────────────────── */
+#main-content {
+    margin-left: 220px;
+    padding: 28px 32px;
+    min-height: 100vh;
+}
+
+.page-header {
+    font-size: 20px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+}
+
+.section-header {
+    font-size: 14px;
+    font-weight: 600;
+    color: #78909C;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #333333;
+}
+
+.page-content {
+    animation: fadeIn 0.2s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Cards ──────────────────────────────────────────────────────── */
+.dongo-card {
+    background: #2d2d2d !important;
+    border: 1px solid #444444 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+.dongo-card .card-header {
+    background: #2d2d2d !important;
+    border-bottom: 1px solid #444444 !important;
+    padding: 12px 16px;
+}
+
+.dongo-card .card-body {
+    padding: 16px;
+}
+
+.card-title {
+    font-size: 14px;
+    font-weight: 500;
+    color: #B0BEC5;
+}
+
+/* ── KPI Cards ──────────────────────────────────────────────────── */
+.kpi-card {
+    background: #2d2d2d !important;
+    border: 1px solid #444444 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    text-align: center;
+}
+
+.kpi-card .card-body {
+    padding: 16px 12px;
+}
+
+.kpi-label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #78909C;
+    margin-bottom: 6px;
+}
+
+.kpi-value {
+    font-size: 28px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 2px;
+    word-break: break-word;
+}
+
+.kpi-unit {
+    font-size: 11px;
+    color: #546E7A;
+    margin: 0;
+}
+
+/* ── Filters ────────────────────────────────────────────────────── */
+.filter-row {
+    background: #2d2d2d;
+    border: 1px solid #444444;
+    border-radius: 8px;
+    padding: 16px 20px;
+}
+
+.filter-label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #78909C;
+    margin-bottom: 8px;
+    display: block;
+}
+
+/* ── Dropdown ───────────────────────────────────────────────────── */
+.dongo-dropdown .Select-control,
+.dongo-dropdown .Select-menu-outer {
+    background-color: #1a1a1a !important;
+    border-color: #444444 !important;
+    color: #FFFFFF !important;
+}
+
+.dongo-dropdown .Select-value-label,
+.dongo-dropdown .Select-placeholder {
+    color: #B0BEC5 !important;
+}
+
+/* ── Benchmark checklist ────────────────────────────────────────── */
+.benchmark-checklist label {
+    color: #B0BEC5 !important;
+    font-size: 13px;
+    margin-right: 12px;
+}
+
+.commodity-radio label {
+    color: #B0BEC5 !important;
+    font-size: 13px;
+    margin-right: 12px;
+}
+
+/* ── Slider ─────────────────────────────────────────────────────── */
+.dongo-slider .rc-slider-track { background-color: #FFC107; }
+.dongo-slider .rc-slider-handle { border-color: #FFC107; background: #FFC107; }
+.dongo-slider .rc-slider-rail   { background-color: #444444; }
+
+/* ── Scrollbar ──────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #1a1a1a; }
+::-webkit-scrollbar-thumb { background: #444444; border-radius: 3px; }
+
+/* ── Slider (override Bootstrap/Darkly purple) ──────────────────── */
+.rc-slider-track                { background-color: #FFC107 !important; }
+.rc-slider-handle               { border-color: #FFC107 !important; background: #FFC107 !important; }
+.rc-slider-handle:hover,
+.rc-slider-handle:active        { border-color: #FFD54F !important; box-shadow: 0 0 0 5px rgba(255,193,7,0.2) !important; }
+.rc-slider-rail                 { background-color: #444444 !important; }
+.rc-slider-dot-active           { border-color: #FFC107 !important; }
+
+/* ── Dropdown dark theme (Dash 2.x) ─────────────────────────────── */
+.dongo-dropdown .Select-control,
+.dongo-dropdown .VirtualizedSelectFocusedOption,
+.dongo-dropdown .Select-menu-outer         { background-color: #1a1a1a !important; border-color: #444444 !important; }
+.dongo-dropdown .Select-option             { background-color: #1a1a1a !important; color: #B0BEC5 !important; }
+.dongo-dropdown .Select-option.is-focused  { background-color: #333333 !important; }
+.dongo-dropdown .Select-value-label        { color: #B0BEC5 !important; }
+.dongo-dropdown .Select-placeholder        { color: #546E7A !important; }
+.dongo-dropdown .Select-arrow-zone         { background: #1a1a1a !important; }
+
+/* Dash 2.x dropdown uses these classes */
+.dongo-dropdown .dropdown                  { background-color: #1a1a1a !important; }
+.dongo-dropdown input                      { background-color: #1a1a1a !important; color: #B0BEC5 !important; }
+/* The actual rendered container */
+.Select.has-value.Select--multi .Select-control,
+.Select.Select--multi .Select-control       { background-color: #1a1a1a !important; }
+.Select-multi-value-wrapper                { background-color: #1a1a1a !important; }
+
+/* ── Global dropdown dark override (catches all dcc.Dropdown) ───── */
+.Select-control                { background-color: #1a1a1a !important; border: 1px solid #444444 !important; }
+.Select-menu-outer             { background-color: #1a1a1a !important; border: 1px solid #444444 !important; z-index: 9999 !important; }
+.Select-option                 { background-color: #1a1a1a !important; color: #B0BEC5 !important; }
+.Select-option.is-focused      { background-color: #2d2d2d !important; color: #ffffff !important; }
+.Select-option.is-selected     { background-color: #333333 !important; color: #FFC107 !important; }
+.Select-value-label            { color: #B0BEC5 !important; }
+.Select-placeholder            { color: #546E7A !important; }
+.Select-input > input          { color: #B0BEC5 !important; background: transparent !important; }
+.Select-arrow                  { border-top-color: #78909C !important; }
+.Select-clear-zone             { color: #78909C !important; }
+.Select--multi .Select-value   { background-color: #333333 !important; border-color: #555555 !important; color: #B0BEC5 !important; }
+.Select--multi .Select-value-icon { border-color: #555555 !important; color: #78909C !important; }
+.Select--multi .Select-value-icon:hover { background-color: #444444 !important; color: #ffffff !important; }
+
+/* Slider tooltip bubble */
+.rc-slider-tooltip-inner       { background-color: #2d2d2d !important; border: 1px solid #444444 !important; color: #B0BEC5 !important; box-shadow: none !important; }
+.rc-slider-tooltip-arrow       { border-top-color: #444444 !important; }
+
+.page-subheader {
+    color: #78909C;
+    margin-top: -12px;
+    margin-bottom: 0;
+    font-size: 13px;
+}
+
+.overview-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 28px;
+}
+
+.overview-filter {
+    min-width: 220px;
+}
+
+.graph-hero {
+    height: 460px !important;
+}
+
+.graph-md {
+    height: 320px !important;
+}
+
+.kpi-card {
+    min-height: 118px;
+}
+
+.card-header {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #B0BEC5 !important;
+}
+
+.js-plotly-plot .plotly .modebar {
+    display: none !important;
+}
+
+.kpi-delta {
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.kpi-delta.up {
+    color: #66BB6A;
+}
+
+.kpi-delta.down {
+    color: #EF5350;
+}
+
+.kpi-delta.flat {
+    color: #78909C;
+}
+
+.kpi-period {
+    font-size: 10px;
+    color: #546E7A;
+    margin-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}

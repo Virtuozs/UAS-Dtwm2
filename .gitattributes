@@ -1,0 +1,8 @@
+data/processed/country_consumption_gas.csv filter=lfs diff=lfs merge=lfs -text
+data/processed/country_consumption_oil.csv filter=lfs diff=lfs merge=lfs -text
+data/processed/country_production_gas.csv filter=lfs diff=lfs merge=lfs -text
+data/processed/country_production_oil.csv filter=lfs diff=lfs merge=lfs -text
+data/processed/goget_units.csv filter=lfs diff=lfs merge=lfs -text
+data/processed/ogim_facilities.csv filter=lfs diff=lfs merge=lfs -text
+data/processed/price_timeseries.csv filter=lfs diff=lfs merge=lfs -text
+dongo.duckdb filter=lfs diff=lfs merge=lfs -text
